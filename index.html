@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PetZone | Accesorios y artículos para mascotas</title><link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<header><div class="wrap"><a class="brand" href="#inicio"><img src="assets/logo.svg" alt="">PetZone</a>
+<nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="admin.html">Administración</a></nav>
+<a class="cartbtn" href="#carrito">🛒 Carrito (<span id="cnt">0</span>)</a></div></header>
+<main><div class="wrap">
+<section data-view="inicio"><div class="hero"><h1>Todo lo básico para tu perro o gato</h1><p>Pocos productos, bien elegidos: calidad antes que cantidad. Alimento, juguetes, paseo y descanso para tu mascota.</p><a class="btn g" href="#catalogo">Ver catálogo</a> <a class="btn" style="background:var(--navy2)" href="#carrito">Ir al carrito</a></div>
+<h2>Productos destacados</h2><div class="grid" id="feat"></div>
+<div class="promos"><div class="promo"><h3>Envío gratis</h3><p>En compras desde <span id="free"></span>.</p></div><div class="promo n"><h3>Novedad: camas lavables</h3><p>Descanso suave para perros y gatos medianos.</p></div><div class="promo n"><h3>Promoción de la semana</h3><p>Lleva juguetes y alimento juntos y ahorra en el envío.</p></div></div></section>
+<section data-view="catalogo" hidden><h2>Catálogo</h2><p>12 productos elegidos con cuidado: calidad antes que cantidad.</p><div class="tabs" id="tabs"></div>
+<div class="filters"><label>Buscar<input id="q" type="search" placeholder="Ej. collar, croquetas"></label><label>Ordenar por<select id="sort"><option value="">Destacados primero</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="az">Nombre: A–Z</option></select></label><label class="chk"><input type="checkbox" id="avail"> Solo disponibles</label><button class="btn s" id="clear" type="button">Limpiar filtros</button></div>
+<p id="count" aria-live="polite"></p><div class="grid" id="cat"></div></section>
+<section data-view="carrito" hidden><h2>Carrito de compras</h2><div id="cart"></div></section>
+<section data-view="compra" hidden><h2>Finalizar compra</h2><div class="two"><form id="f" novalidate class="box">
+<label>Nombre completo<input name="nombre" autocomplete="name"><span class="err"></span></label>
+<label>Correo electrónico<input name="correo" type="email" autocomplete="email"><span class="err"></span></label>
+<label>Dirección de entrega<textarea name="dir" rows="3"></textarea><span class="err"></span></label>
+<label>Método de pago (simulado)<select name="pago"><option value="">Selecciona una opción</option><option>Tarjeta (simulado)</option><option>Transferencia (simulado)</option><option>Pago contra entrega (simulado)</option></select><span class="err"></span></label>
+<button class="btn g">Confirmar pedido</button></form><div class="box" id="sum"></div></div></section>
+<section data-view="confirmacion" hidden><div class="box okbox" id="conf"></div></section>
+<section data-view="nosotros" hidden><h2>Sobre PetZone</h2><div class="two"><div class="box"><p>PetZone es una tienda en línea de accesorios y artículos básicos para perros y gatos, pensada para que comprar sea simple.</p><h3>Misión</h3><p>Ofrecer productos útiles y de calidad que hagan más cómoda la vida de las mascotas y sus familias.</p><h3>Visión</h3><p>Ser la tienda de confianza para cuidar a las mascotas, con un servicio cercano y fácil de usar.</p></div>
+<div class="box"><h3>Contacto</h3><p>📧 contacto@petzone.example<br>📞 55 0000 0000<br>📍 Calle Ejemplo 123, Ciudad de México</p><h3>Horarios de atención (ficticios)</h3><p>Lunes a viernes: 9:00 a 18:00<br>Sábados: 10:00 a 14:00<br>Domingos: cerrado</p></div></div></section>
+</div></main>
+<footer>© 2026 PetZone · Proyecto de demostración: no se realizan cobros reales.</footer>
+<script src="js/data.js"></script><script src="js/store.js"></script><script src="js/shop.js"></script></body></html>
